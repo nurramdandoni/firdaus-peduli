@@ -1,0 +1,2 @@
+# vendara-apps
+# firdaus-peduli
